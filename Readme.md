@@ -1,111 +1,139 @@
- <div align="center">
+ 
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=VEKESHHARI+RAJASEKAR;CYBERSECURITY+%7C+SECURITY+RESEARCH;BREAK+IT.+UNDERSTAND+IT.+SECURE+IT." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vekeshhari+Rajasekar;Cybersecurity+Enthusiast;Aspiring+Security+Analyst;Building+%26+Securing+Digital+Systems" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=39DCEB&center=true&vCenter=true&width=850&lines=B.Tech+CSE+-+Cyber+Security;SOC+%7C+VAPT+%7C+NETWORK+SECURITY;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Animated focus areas"/>
+### `> Cybersecurity | Ethical Hacking | Secure Systems`
 
-<br/>
+<p>
+  <a href="https://github.com/Vekeshhari">
+    <img src="https://img.shields.io/badge/GitHub-Vekeshhari-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:rajasekarsenthilkumari@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Vekeshhari&style=for-the-badge&color=00ff41" alt="Profile views"/>
+</p>
 
-<a href="https://github.com/Vekeshhari"><img src="https://img.shields.io/badge/GitHub-Vekeshhari-0D1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub"/></a>
-<a href="mailto:rajasekarsenthilkumari@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=Vekeshhari&label=PROFILE+VIEWS&color=00FF41&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-00FF41?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Location-Chennai%2C%20India-39DCEB?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Graduation-May%202027-00FF41?style=flat-square&labelColor=0d1117" />
 
 </div>
 
 ---
 
-## `whoami` — About Me
-
-I'm a final-year B.Tech Computer Science and Engineering student specialising in **Cyber Security** at **Amrita School of Computing, Chennai**.
-
-I enjoy exploring how systems work, understanding security weaknesses, and building practical solutions. My interests include security operations, vulnerability assessment, network security, and secure application development.
+## `./about-me` — Who Am I?
 
 ```bash
-$ whoami
-Cybersecurity Student | Security Enthusiast
-
-$ current_focus
-SOC Analysis • VAPT • Network Security • Cloud Security
-
-$ mindset
-Learn → Build → Test → Improve
+┌──(vekeshhari㉿github)-[~]
+└─$ whoami
 ```
+
+I'm a final-year **B.Tech Computer Science Engineering (Cyber Security)** student at **Amrita School of Computing, Chennai**, with a strong interest in cybersecurity, ethical hacking, vulnerability assessment, and secure software development.
+
+I enjoy exploring security tools, understanding attack techniques in controlled environments, solving CTF challenges, and building practical security-focused applications.
+
+- 🎓 B.Tech CSE – Cyber Security | Expected May 2027
+- 📊 CGPA: 8.64
+- 🔐 Interested in SOC operations, VAPT, and application security
+- 🧪 Hands-on experience with security tools and lab-based investigations
+- 🏆 CTF participant and cybersecurity competition finalist
+- 💻 Solved 200+ problems on LeetCode and 100+ challenges on picoCTF
 
 ---
 
-## `./projects` — Featured Projects
+## `./featured-projects` — Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [ThreatLens — Email Threat Analysis](https://github.com/Vekeshhari/Email-threat-analysis)
+### 🔍 ThreatLens
+**Email Threat Analysis & Phishing Detection Platform**
 
-**Email security and phishing detection platform**
+A web-based security platform designed to investigate suspicious emails and identify phishing indicators.
 
-A Flask-based application designed to investigate suspicious emails, identify phishing indicators, detect lookalike domains, analyse URLs, and assess email authentication signals.
+- Detects suspicious email content and spoofing indicators
+- Uses Levenshtein distance and lookalike-character detection
+- Analyzes URLs and email authentication indicators
+- Integrates VirusTotal for URL and file-hash reputation checks
+- Generates risk scores and PDF investigation reports
+- Includes scan history, authentication, and dashboards
 
-- URL reputation checks using VirusTotal
-- Sender spoofing and lookalike detection
-- SPF, DKIM and DMARC analysis
-- Risk scoring and investigation reports
-- MySQL-backed scan history
+**Tech Stack:**
 
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square"/>
+`Flask` `MySQL` `HTML` `CSS` `Bootstrap` `REST API` `VirusTotal` `Docker`
+
+<a href="https://github.com/Vekeshhari/Email-threat-analysis">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="View ThreatLens"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### [AWS Remote Monitoring System](https://github.com/Vekeshhari/AWS-Based-Remote-Monitoring-Administration-System)
+### ☁️ AWS Remote Monitoring
+**AWS-Based Remote Monitoring & Administration System**
 
-**Remote monitoring and administration research project**
+An experimental remote administration project developed to explore network communication and remote system management in an authorized lab environment.
 
-An experimental remote monitoring system built around AWS EC2 and TCP/IP socket communication.
-
-- Remote terminal access
-- Screen streaming and screenshot capture
-- File transfer
+- TCP/IP socket-based communication
+- AWS EC2 integration
 - Multi-port relay architecture
-- Concurrent communication using multithreading
+- Terminal access and screen streaming
+- Screenshot capture and file transfer
+- Multithreading and reconnect handling
 
-<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/> <img src="https://img.shields.io/badge/TCP%2FIP-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Socket_Programming-0D1117?style=flat-square"/>
+**Tech Stack:**
 
-<sub>Experimental research: use only in authorised, isolated lab environments.</sub>
+`Python` `AWS EC2` `TCP/IP` `Socket Programming` `Multithreading`
+
+<a href="https://github.com/Vekeshhari/AWS-Based-Remote-Monitoring-Administration-System">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="View AWS project"/>
+</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [USB HID Security Research](https://github.com/Vekeshhari/Keylogger_digispark)
+### 🔌 USB HID Security Research
+**Digispark BadUSB & Windows Security Analysis**
 
-**Windows endpoint security research**
+A controlled security research project exploring USB HID behaviour and Windows endpoint security considerations.
 
-A controlled research project exploring USB HID attack surfaces, Windows input monitoring, and endpoint telemetry.
+- Explores Digispark-based USB HID behaviour
+- C++-based Windows input monitoring research
+- Studies file attributes and data-handling behaviour
+- Flask-based file delivery in a lab environment
+- Examines endpoint security risks and defensive considerations
 
-- Digispark-based HID security exploration
-- Windows API-based monitoring research
-- Analysis of endpoint visibility and data flow
-- Flask and PowerShell components for lab testing
+**Tech Stack:**
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
+`C++` `Digispark` `Windows` `Flask` `PowerShell`
 
-<sub>Security research only. Not intended for unauthorised monitoring or data collection.</sub>
+<a href="https://github.com/Vekeshhari/Keylogger_digispark">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="View USB HID project"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### `./currently-learning`
+### 🚀 Currently Exploring
+**Security Operations & Vulnerability Assessment**
 
-**Building stronger security foundations**
+Continuously improving practical cybersecurity skills through hands-on learning.
 
-- Security Operations Centre workflows
-- Vulnerability assessment and penetration testing
-- Network traffic analysis
-- Cloud security fundamentals
-- Secure coding and application security
+- SIEM monitoring and log investigation
+- Network reconnaissance and traffic analysis
+- Vulnerability assessment and validation
+- Web application security testing
+- Linux and Windows security fundamentals
+- CTF challenges and security research
 
-<img src="https://img.shields.io/badge/LEARN-00FF41?style=flat-square"/> <img src="https://img.shields.io/badge/PRACTISE-39DCEB?style=flat-square"/> <img src="https://img.shields.io/badge/IMPROVE-9B5DE5?style=flat-square"/>
+**Areas of Interest:**
+
+`SOC` `VAPT` `SIEM` `Network Security` `Web Security`
 
 </td>
 </tr>
@@ -113,106 +141,125 @@ A controlled research project exploring USB HID attack surfaces, Windows input m
 
 ---
 
-## `./tech-stack` — Technical Skills
+## `./technical-skills` — Technical Arsenal
 
-<div align="center">
+### Programming & Scripting
 
-<img src="https://skillicons.dev/icons?i=cpp,c,bash,powershell,mysql,linux,windows,aws,git,github,flask&theme=dark&perline=8" alt="Technical skills"/>
+<p>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+<img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
-</div>
+### Cybersecurity Tools
 
-| Domain | Technologies and tools |
-|---|---|
-| **Programming & scripting** | C++, C, Bash, PowerShell, SQL |
-| **Security** | Cybersecurity, VAPT, Ethical Hacking, Secure Coding, Cryptography, Web Security |
-| **Security tools** | Nmap, Wireshark, Burp Suite, Metasploit, Hydra, Nessus, SET, VirusTotal |
-| **Platforms** | Linux, Windows, AWS EC2 |
-| **Development tools** | Git, Jira, VS Code, Flask, MySQL |
+<p>
+<img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hydra-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SET-Security_Toolkit-00FF41?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"/>
+<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+</p>
+
+### Platforms & Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+</p>
+
+### Core Areas
+
+`Cybersecurity` `Network Security` `Ethical Hacking` `VAPT` `Secure Coding` `Cryptography` `Web Application Security`
 
 ---
 
 ## `./certifications` — Certifications
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner"/>
-<img src="https://img.shields.io/badge/Splunk-Cybersecurity_Defense_Architect-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk certification"/>
-<img src="https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity-0033A0?style=for-the-badge&logo=isc2&logoColor=white" alt="ISC2 CC"/>
-
-</div>
-
-- AWS Certified Cloud Practitioner
-- Splunk Certified Cybersecurity Defense Architect
-- ISC2 Certified in Cybersecurity (CC) — Exam Passed
-- Ethical Hacking Essentials — EC-Council
-- Ethical Hacking: Capture the Flag Walkthroughs — EC-Council
-- Foundation Certificate in Programming and Data Science — IIT Madras
+| Certification | Status |
+|---|---|
+| AWS Certified Cloud Practitioner | ✅ Certified |
+| Splunk Certified Cybersecurity Defense Architect | ✅ Certified |
+| ISC2 Certified in Cybersecurity (CC) | ✅ Exam Passed |
+| Ethical Hacking Essentials – EC-Council | ✅ Completed |
+| Ethical Hacking CTF Walkthroughs v1, v2 & v3 – EC-Council | ✅ Completed |
+| Foundation Certificate in Programming and Data Science – IIT Madras | ✅ Completed |
 
 ---
 
-## `./achievements` — Highlights
+## `./achievements` — Achievements & Recognition
 
-- **Top 10 finalist among 164 teams** — Society for Electronic Transactions and Security (SETS), 2026
-- **Second Prize** — Cyber Shield Hackathon, 2026
-- **First Prize** — Vel Tech CyberCatalyst, 2026
-- **GATE 2026** — Qualified, Computer Science and Information Technology
-- **First Prize** — BIS Club, Information Security Standard Writing, 2025
-- **Second Prize** — Nakshatra '25 CTF
-- Solved **100+ picoCTF challenges**
-- Solved **200+ LeetCode problems**
+- 🏅 **Top 10 Finalist** – SETS 2026, among 164 teams
+- 🥈 **Second Prize** – Cyber Shield Hackathon, Amrita, March 2026
+- 🥇 **First Prize** – Vel Tech CyberCatalyst 2026, February 2026
+- 🎓 **GATE 2026** – Qualified in Computer Science & Information Technology
+- 🥇 **First Prize** – BIS Club, July 2025; authored the standard *Information Security – Software-Based Secure Email Gateway – Specification*
+- 🥈 **Second Prize** – Nakshatra '25 CTF
+- 🧩 Solved **100+ picoCTF challenges**
+- 💻 Solved **200+ LeetCode problems**
 
 ---
 
 ## `./experience` — Experience & Community
 
-**Cybersecurity Intern — ShadowFox (Virtual)**
+### Cybersecurity Intern – ShadowFox
+*Virtual | April 2025*
 
-- Performed vulnerability assessment tasks on simulated environments.
+- Worked on assigned cybersecurity tasks involving vulnerability assessment and penetration testing concepts.
 - Used Nmap, Wireshark, and Metasploit for reconnaissance and security analysis.
-- Reviewed findings and explored remediation recommendations.
+- Practised network traffic analysis and validation of security findings.
+- Explored remediation recommendations for identified security issues.
 
-**Event Host & Organizer — Ciphermatics 2025, Amrita Cyber Nation**
+### Event Host & Organizer – Ciphermatics 2025
+*Amrita Cyber Nation | September 2025*
 
-- Organised and hosted a three-round event covering mathematics, logic, cryptography, and cybersecurity.
-- Coordinated activities for 75 participants.
+- Hosted and organized a three-round technical event.
+- Designed activities around mathematics, logical reasoning, cryptography, and cybersecurity.
+- Coordinated participation from 75 attendees.
 
 ---
 
-## `./github-stats` — GitHub Analytics
+## `./github-activity` — GitHub Activity
 
-<div align="center">
+I regularly use GitHub to document my projects, experiment with technologies, and share my learning journey.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vekeshhari&show_icons=true&theme=transparent&hide_border=true&title_color=00FF41&icon_color=39DCEB&text_color=C9D1D9&rank_icon=github&cache_seconds=1800" alt="GitHub statistics"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekeshhari&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=C9D1D9&cache_seconds=1800" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vekeshhari&bg_color=0d1117&color=00ff41&line=39dceb&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/Vekeshhari?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="Explore repositories"/>
+  </a>
+</p>
 
 ---
 
 ## `./connect` — Let's Connect
 
-I'm open to cybersecurity discussions, CTF collaborations, learning opportunities, and entry-level security roles.
+<p align="center">
+  <a href="mailto:rajasekarsenthilkumari@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/Vekeshhari">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 <div align="center">
 
-<a href="mailto:rajasekarsenthilkumari@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
-<a href="https://github.com/Vekeshhari"><img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub"/></a>
+### `> Think. Explore. Secure.`
 
-**Chennai, Tamil Nadu, India**
+**"Learning how systems work. Understanding how they fail. Building them to be more secure."**
 
-<br/>
-
-```text
-[ SYSTEM STATUS: LEARNING ]
-[ SECURITY MINDSET: ACTIVE ]
-[ NEXT OBJECTIVE: KEEP BUILDING ]
-```
-
-**"Break it. Understand it. Secure it."**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:39DCEB&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
