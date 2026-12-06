@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=VEKESHHARI+RAJASEKAR;CYBERSECURITY+%7C+SECURITY+RESEARCH;BREAK+IT.+UNDERSTAND+IT.+SECURE+IT." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=VEKESHHARI+RAJASEKAR;CYBERSECURITY+%7C+SECURITY+RESEARCH;BREAK+IT.+UNDERSTAND+IT.+SECURE+IT." alt="Animated introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=39DCEB&center=true&vCenter=true&width=850&lines=B.Tech+CSE+-+Cyber+Security;SOC+%7C+VAPT+%7C+NETWORK+SECURITY;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Animated focus areas" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=39DCEB&center=true&vCenter=true&width=850&lines=B.Tech+CSE+-+Cyber+Security;SOC+%7C+VAPT+%7C+NETWORK+SECURITY;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Animated focus areas"/>
 
 <br/>
 
@@ -32,16 +32,6 @@ Learn → Build → Test → Improve
 ```
 
 ---
-
-## `./activity` — Cyber Activity Matrix
-
-<div align="center">
-
-<img src="./assets/cyber-calendar.svg" width="100%" alt="Animated cybersecurity activity calendar"/>
-
-<sub>Animated terminal-inspired activity visual · Decorative profile graphic, not live contribution data</sub>
-
-</div>
 
 ## `./projects` — Featured Projects
 
@@ -115,7 +105,7 @@ A controlled research project exploring USB HID attack surfaces, Windows input m
 - Cloud security fundamentals
 - Secure coding and application security
 
-<img src="https://img.shields.io/badge/LEARN-00FF41?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/PRACTISE-39DCEB?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/IMPROVE-9B5DE5?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/LEARN-00FF41?style=flat-square"/> <img src="https://img.shields.io/badge/PRACTISE-39DCEB?style=flat-square"/> <img src="https://img.shields.io/badge/IMPROVE-9B5DE5?style=flat-square"/>
 
 </td>
 </tr>
@@ -192,13 +182,9 @@ A controlled research project exploring USB HID attack surfaces, Windows input m
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vekeshhari&show_icons=true&theme=transparent&hide_border=true&title_color=00FF41&icon_color=39DCEB&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vekeshhari&show_icons=true&theme=transparent&hide_border=true&title_color=00FF41&icon_color=39DCEB&text_color=C9D1D9&rank_icon=github&cache_seconds=1800" alt="GitHub statistics"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekeshhari&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=C9D1D9" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Vekeshhari&theme=transparent&hide_border=true&ring=00FF41&fire=39DCEB&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekeshhari&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=C9D1D9&cache_seconds=1800" alt="Most used languages"/>
 
 <br/>
 
